@@ -124,7 +124,7 @@ export default function LandingPage() {
         {
           title: "Night ambiance",          description: "Set the perfect mood.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CPVh5hGTW8Gf0opDTum1Jbd2GW/uploaded-1776459858046-qb44h22f.jpg"},
         {
-          title: "Magical stars",          description: "Transform your reality.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CPVh5hGTW8Gf0opDTum1Jbd2GW/uploaded-1776459947906-9tzuhtgc.jpg"},
+          title: "Magical stars",          description: "Transform your reality.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CPVh5hGTW8Gf0opDTum1Jbd2GW/uploaded-1776460771093-js3vlbqu.jpg"},
       ]}
       title="Escape Into Your Own Galaxy ✨"
       description="Astronova projects a stunning starry sky directly into your room. Create a peaceful atmosphere that helps you relax, sleep, and enjoy your space."
@@ -177,7 +177,7 @@ export default function LandingPage() {
       description="See how your space changes from boring to breathtaking."
       subdescription="Before vs After impact."
       icon={Video}
-      imageSrc="http://img.b2bpic.net/free-photo/woman-using-vr-glasses-bed_23-2147790402.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CPVh5hGTW8Gf0opDTum1Jbd2GW/uploaded-1776461852132-lepid1pw.jpg"
       mediaAnimation="blur-reveal"
     />
   </div>
@@ -271,7 +271,7 @@ export default function LandingPage() {
           name: "address",          type: "text",          placeholder: "Shipping address",          required: true,
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/abstract-smoke-soundwaves_23-2148227227.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CPVh5hGTW8Gf0opDTum1Jbd2GW/uploaded-1776461927870-wyx20h2q.jpg"
       buttonText="Buy Now"
     />
   </div>
