@@ -109,7 +109,7 @@ export default function LandingPage() {
       description="After long days, your room feels dull and your mind won’t relax. You scroll endlessly, but nothing truly helps you unwind."
       subdescription="It's time to reclaim your rest."
       icon={Moon}
-      imageSrc="http://img.b2bpic.net/free-photo/people-christmas-decorations-man-woman-red-sweater_1157-45288.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CPVh5hGTW8Gf0opDTum1Jbd2GW/uploaded-1776459141574-4aehlnd7.jpg"
       mediaAnimation="slide-up"
     />
   </div>
@@ -120,11 +120,11 @@ export default function LandingPage() {
       useInvertedBackground={true}
       features={[
         {
-          title: "Relax instantly",          description: "Fade away stress.",          imageSrc: "http://img.b2bpic.net/free-photo/astral-wallpapers-composition-with-planet_23-2149687886.jpg"},
+          title: "Relax instantly",          description: "Fade away stress.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CPVh5hGTW8Gf0opDTum1Jbd2GW/uploaded-1776459663312-bdsawq4g.jpg"},
         {
-          title: "Night ambiance",          description: "Set the perfect mood.",          imageSrc: "http://img.b2bpic.net/free-photo/bright-spots-turquoise-light_23-2147786105.jpg"},
+          title: "Night ambiance",          description: "Set the perfect mood.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CPVh5hGTW8Gf0opDTum1Jbd2GW/uploaded-1776459858046-qb44h22f.jpg"},
         {
-          title: "Magical stars",          description: "Transform your reality.",          imageSrc: "http://img.b2bpic.net/free-photo/desk-lamp-with-minimalist-monochrome-background_23-2150763364.jpg"},
+          title: "Magical stars",          description: "Transform your reality.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CPVh5hGTW8Gf0opDTum1Jbd2GW/uploaded-1776459947906-9tzuhtgc.jpg"},
       ]}
       title="Escape Into Your Own Galaxy ✨"
       description="Astronova projects a stunning starry sky directly into your room. Create a peaceful atmosphere that helps you relax, sleep, and enjoy your space."
@@ -139,11 +139,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "v1",          name: "Galaxy Pattern",          price: "€25,99",          imageSrc: "http://img.b2bpic.net/free-photo/blurred-prism-lights-top-view_23-2148771723.jpg"},
+          id: "v1",          name: "Galaxy Pattern",          price: "€25,99",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CPVh5hGTW8Gf0opDTum1Jbd2GW/uploaded-1776459546824-h9wd2ruh.jpg"},
         {
-          id: "v2",          name: "Starry Sky",          price: "€25,99",          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-standing-universe-texture-projection_23-2149512110.jpg"},
+          id: "v2",          name: "Starry Sky",          price: "€25,99",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CPVh5hGTW8Gf0opDTum1Jbd2GW/uploaded-1776459462528-sbcfws6j.jpg"},
         {
-          id: "v3",          name: "Saturn Pattern",          price: "€25,99",          imageSrc: "http://img.b2bpic.net/free-photo/solar-system-planet-collage_23-2150188968.jpg"},
+          id: "v3",          name: "Saturn Pattern",          price: "€25,99",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CPVh5hGTW8Gf0opDTum1Jbd2GW/uploaded-1776459425536-a8c5js52.jpg"},
       ]}
       title="Choose Your Galaxy 🌠"
       description="Pick the universe that fits your vibe."
