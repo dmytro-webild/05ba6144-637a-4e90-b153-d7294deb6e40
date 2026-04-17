@@ -139,7 +139,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "v1",          name: "Galaxy Pattern",          price: "€25,99",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CPVh5hGTW8Gf0opDTum1Jbd2GW/uploaded-1776459546824-h9wd2ruh.jpg"},
+          id: "v1",          name: "Galaxy Pattern",          price: "€25,99",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CPVh5hGTW8Gf0opDTum1Jbd2GW/uploaded-1776460574560-bm33l22e.jpg"},
         {
           id: "v2",          name: "Starry Sky",          price: "€25,99",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CPVh5hGTW8Gf0opDTum1Jbd2GW/uploaded-1776459462528-sbcfws6j.jpg"},
         {
