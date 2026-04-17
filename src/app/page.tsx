@@ -245,7 +245,7 @@ export default function LandingPage() {
       faqsAnimation="slide-up"
       faqs={[
         {
-          id: "f1",          title: "How long is shipping?",          content: "5–10 business days."},
+          id: "f1",          title: "How long is shipping?",          content: "7–20 business days."},
         {
           id: "f2",          title: "Is it easy to use?",          content: "Yes, just plug it in and enjoy."},
         {
